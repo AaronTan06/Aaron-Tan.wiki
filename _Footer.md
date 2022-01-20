@@ -7,7 +7,7 @@
     </script>
 <style>
 body { 
-    background-color: DarkTurquoise;
+    background-color: DarkSalegrey;
     color: White;
 }
 body {
@@ -34,14 +34,14 @@ img {
     <img src="https://maylim17.github.io/img/avatars/female-2.png" />
 
     <!-- Heading -->
-    <h1> Hi! My name is May </h1>
+    <h1> Hi! My name is Aaron Tan </h1>
 
     <!-- Divider -->
     <div class="divider-line"></div><i class="icon fas fa-star"></i><div class="divider-line"></div>
     
     <!-- Description -->
     <p>
-        I love my cat Nala and I enjoy playing with her during my free time.
+        I love my dogs Teddy and I enjoy playing with her during my free time.
     </p>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/js/all.min.js" crossorigin="anonymous"></script>
