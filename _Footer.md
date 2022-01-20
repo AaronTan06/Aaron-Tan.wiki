@@ -31,7 +31,7 @@ img {
 </style>
 <body>
     <!-- Image -->
-    <img src="https://maylim17.github.io/img/avatars/female-2.png" />
+    <img src="https://maylim17.github.io/img/avatars/male-3.png" />
 
     <!-- Heading -->
     <h1> Hi! My name is Aaron Tan </h1>
