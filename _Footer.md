@@ -33,7 +33,7 @@ img {
     <!-- Image -->
     <img src="https://maylim17.github.io/img/avatars/male-3.png" />
 
-    <!-- Heading -->
+    <!-- All about Aaron -->
     <h1> Hi! My name is Aaron Tan </h1>
 
     <!-- Divider -->
@@ -41,7 +41,7 @@ img {
     
     <!-- Description -->
     <p>
-        I love my dogs Teddy and I enjoy playing with her during my free time.
+        I love watching YouTube and play games during my free time.
     </p>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/js/all.min.js" crossorigin="anonymous"></script>
